@@ -1,0 +1,12 @@
+[package]
+name = "miner"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+btclib = { path = "../lib" }
+chrono = { version = "0.4.44", features = ["serde"] }
+anyhow = "1.0.86"
+clap = { version = "4.5.8", features = ["derive"] }
+flume = "0.11.0"
+tokio = { version = "1.38.0", features = ["full"] }

@@ -1,0 +1,14 @@
+# Rust
+target/
+**/*.rs.bk
+
+# Bitcoin Data (Private!)
+*.priv.cbor
+*.pub.pem
+wallet_config.toml
+blockchain.cbor
+node/blockchain.cbor
+
+# Logs
+logs/
+**/*.log*

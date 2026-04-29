@@ -1,0 +1,21 @@
+[package]
+name = "wallet"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1.0.86"
+btclib = { path = "../lib" }
+chrono = { version = "0.4.44", features = ["serde"] }
+clap = { version = "4.5.8", features = ["derive"] }
+cursive = "0.21.1"
+kanal = "0.1.0-pre8"
+serde = { version = "1.0.228", features = ["derive"] }
+tokio = { version = "1.38.0", features = ["full"] }
+toml = "0.8.14"
+tracing = "0.1.41"
+tracing-subscriber = { version = "0.3.19", features = ["env-filter"] }
+tracing-appender = "0.2.3"
+uuid = { version = "1.23.1", features = ["v4", "serde"] }
+crossbeam-skiplist = "0.1.3"
+text-to-ascii-art = "0.1.5"
